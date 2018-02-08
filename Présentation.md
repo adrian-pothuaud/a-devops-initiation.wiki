@@ -1,0 +1,1 @@
+Ce projet est un test d'intégration de pratiques DevOps sur un projet d'application Web avec Node.js
